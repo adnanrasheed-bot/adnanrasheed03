@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Malik Adnan | Cybersecurity Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo"><span>&lt;</span>MalikAdnan<span>/&gt;</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="menu-toggle" id="mobile-menu">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <p class="terminal-prompt">root@kali:~# ./profile.sh</p>
+            <h1>Hi, I'm <span class="highlight">Malik Adnan</span></h1>
+            <h2 class="typing-container">Role: <span id="typing-text"></span><span class="cursor">|</span></h2>
+            <p class="hero-desc">
+                Cybersecurity student focused on ethical hacking, network defense, vulnerability assessment, and practical security labs.
+            </p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn primary-btn">Explore Projects</a>
+                <a href="#contact" class="btn secondary-btn">Contact Me</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <h2 class="section-title">01. <span>About Me</span></h2>
+        <div class="about-text">
+            <p>
+                I am <strong>Malik Adnan</strong>, a cybersecurity student building hands-on experience in offense and defense, Linux environments, and web application security.
+            </p>
+            <p>
+                I regularly practice real-world scenarios, packet inspection, privilege escalation, and OWASP Top 10 fundamentals while building small security utilities.
+            </p>
+            <div class="stats">
+                <div class="stat-box">
+                    <h3>50+</h3>
+                    <p>CTF & Lab Rooms</p>
+                </div>
+                <div class="stat-box">
+                    <h3>10+</h3>
+                    <p>Security Scripts</p>
+                </div>
+                <div class="stat-box">
+                    <h3>OWASP</h3>
+                    <p>Web Security Focus</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section bg-darker">
+        <h2 class="section-title">02. <span>Core Skills</span></h2>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <i class="fas fa-user-secret"></i>
+                <h3>Penetration Testing</h3>
+                <p>Reconnaissance, Burp Suite, SQL Injection, XSS, and basic exploitation workflows.</p>
+            </div>
+            <div class="skill-card">
+                <i class="fas fa-network-wired"></i>
+                <h3>Network Security</h3>
+                <p>TCP/IP, Nmap scanning, Wireshark packet analysis, firewalls, and traffic monitoring.</p>
+            </div>
+            <div class="skill-card">
+                <i class="fab fa-linux"></i>
+                <h3>Linux & Systems</h3>
+                <p>Kali Linux, Ubuntu, Bash scripting, file permissions, and virtual lab setups.</p>
+            </div>
+            <div class="skill-card">
+                <i class="fas fa-code"></i>
+                <h3>Scripting & Web</h3>
+                <p>Python automation, HTML5, CSS3, JavaScript, and basic SQL.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section">
+        <h2 class="section-title">03. <span>Projects & Labs</span></h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <div class="project-header">
+                    <i class="fas fa-shield-halved"></i>
+                    <a href="#" aria-label="GitHub Repository"><i class="fab fa-github"></i></a>
+                </div>
+                <h3>Port & Host Discovery Script</h3>
+                <p>Python-based network scanner to check reachable hosts and common open ports in lab environments.</p>
+                <div class="tech-stack">
+                    <span>Python</span>
+                    <span>Sockets</span>
+                    <span>Networking</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-header">
+                    <i class="fas fa-key"></i>
+                    <a href="#" aria-label="GitHub Repository"><i class="fab fa-github"></i></a>
+                </div>
+                <h3>Password & Hash Audit Tool</h3>
+                <p>Command-line utility to test password complexity and demonstrate hash verification concepts.</p>
+                <div class="tech-stack">
+                    <span>Python</span>
+                    <span>Hashing</span>
+                    <span>CLI</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-header">
+                    <i class="fas fa-bug"></i>
+                    <a href="#" aria-label="GitHub Repository"><i class="fab fa-github"></i></a>
+                </div>
+                <h3>Vulnerable Web Lab Notes</h3>
+                <p>Structured writeups and remediation examples covering authentication flaws, XSS, and input validation.</p>
+                <div class="tech-stack">
+                    <span>OWASP</span>
+                    <span>Web</span>
+                    <span>Remediation</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section bg-darker">
+        <h2 class="section-title">04. <span>Contact</span></h2>
+        <div class="contact-container">
+            <p class="contact-info">
+                Reach out for internships, security study groups, or project collaboration.
+            </p>
+
+            <div class="direct-email">
+                <i class="fas fa-envelope"></i>
+                <a href="mailto:malikadnan67363@gmail.com">malikadnan67363@gmail.com</a>
+                <button type="button" id="copy-email-btn" title="Copy Email">
+                    <i class="fas fa-copy"></i>
+                </button>
+                <span id="copy-msg">Copied</span>
+            </div>
+
+            <form id="contact-form" class="contact-form">
+                <input type="text" id="name" placeholder="Your Name" required>
+                <input type="email" id="email" placeholder="Your Email" required>
+                <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+                <button type="submit" class="btn primary-btn">Send via Email App</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>Malik Adnan &copy; 2026 &bull; Cybersecurity Portfolio</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
